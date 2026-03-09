@@ -1,0 +1,38 @@
+<svg width="220" height="200" viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cinemaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7928CA"/>
+      <stop offset="100%" stop-color="#FF0080"/>
+    </linearGradient>
+
+    <linearGradient id="lightBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="white" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="110" cy="90" r="70" fill="url(#cinemaGrad)" />
+
+  <!-- Letter C -->
+  <path d="M140 60 
+           A40 40 0 1 0 140 120"
+        stroke="white"
+        stroke-width="12"
+        fill="none"
+        stroke-linecap="round"/>
+
+  <!-- Spotlight Beam -->
+  <polygon points="40,40 110,80 40,120"
+           fill="url(#lightBeam)" />
+
+  <!-- Text -->
+  <text x="50%" y="185"
+        text-anchor="middle"
+        font-size="22"
+        font-weight="bold"
+        font-family="Arial"
+        fill="#333">
+    CINEMA
+  </text>
+</svg>
